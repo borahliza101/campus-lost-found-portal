@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Browse Items - Lost & Found</title>
+    <link rel="stylesheet" href="browse.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="logo">Lost<span>&Found</span></div>
+        <div class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="browse.html" class="active">Browse</a>
+            <a href="report.html">Report</a>
+            <a href="my-items.html">My Items</a>
+            <button onclick="logout()" class="logout-btn">Logout</button>
+        </div>
+    </nav>
+
+    <section class="hero-section">
+
+    <div class="hero-content">
+
+        <h1>
+            Reconnect With Your Lost Items
+        </h1>
+
+        <p>
+            Browse community reports, search for your belongings,
+            and help others recover their lost items on campus.
+        </p>
+
+        <div class="search-box">
+
+            <input
+                type="text"
+                id="searchBar"
+                placeholder="Search items..."
+                onkeyup="filterItems()"
+            >
+
+            <select id="categoryFilter" onchange="filterItems()">
+                <option value="">All Categories</option>
+                <option value="Electronics">Electronics</option>
+                <option value="ID Cards & Keys">ID Cards & Keys</option>
+                <option value="Books & Stationery">Books & Stationery</option>
+                <option value="Accessories">Accessories</option>
+                <option value="Bags">Bags</option>
+                <option value="Clothing">Clothing</option>
+                <option value="Others">Others</option>
+            </select>
+
+            <select id="typeFilter" onchange="filterItems()">
+                <option value="">All Types</option>
+                <option value="Lost">Lost</option>
+                <option value="Found">Found</option>
+            </select>
+
+            <select id="statusFilter" onchange="filterItems()">
+                <option value="">All Status</option>
+                <option value="Active">Active</option>
+                <option value="Resolved">Resolved</option>
+            </select>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<div class="items-grid" id="itemsGrid"></div>
+
+<section class="stats-section">
+
+    <div class="stats-header">
+
+        <h2>
+            Building a More Helpful Campus Community
+        </h2>
+
+        <p>
+            Every report helps students reconnect
+            with their belongings faster and safer.
+        </p>
+
+    </div>
+
+    <div class="stats-grid">
+
+        <div class="stat-card">
+            <h3>250+</h3>
+            <p>Items Reported</p>
+        </div>
+
+        <div class="stat-card">
+            <h3>120+</h3>
+            <p>Items Recovered</p>
+        </div>
+
+        <div class="stat-card">
+            <h3>24/7</h3>
+            <p>Student Community Support</p>
+        </div>
+
+    </div>
+
+</section>
+
+<footer class="footer">
+
+    <div class="footer-content">
+
+        <div class="footer-left">
+
+            <h2>Lost<span>&Found</span></h2>
+
+            <p>
+                Helping students reconnect with their
+                belongings through a safer campus community.
+            </p>
+
+        </div>
+
+        <div class="footer-links">
+
+            <a href="index.html">Home</a>
+            <a href="browse.html">Browse</a>
+            <a href="report.html">Report</a>
+            <a href="my-items.html">My Items</a>
+
+        </div>
+
+    </div>
+
+    <div class="footer-bottom">
+
+        © 2026 Lost&Found Portal. All rights reserved.
+
+    </div>
+
+</footer>
+
+<script src="common.js"></script>
+<script src="browse.js"></script>
+   
+</body>
+</html>

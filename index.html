@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home - Lost & Found</title>
+    <link rel="stylesheet" href="index.css">
+</head>
+
+<body>
+
+    <!-- =========================================
+         NAVBAR
+    ========================================== -->
+    <nav class="navbar">
+
+        <div class="logo">
+            Lost<span>&Found</span>
+        </div>
+
+        <div class="nav-links">
+
+            <a href="index.html" class="active">
+                Home
+            </a>
+
+            <a href="browse.html">
+                Browse
+            </a>
+
+            <a href="report.html">
+                Report
+            </a>
+
+            <a href="my-items.html">
+                My Items
+            </a>
+
+            <button onclick="logout()" class="logout-btn">
+                Logout
+            </button>
+
+        </div>
+
+    </nav>
+
+    <!-- =========================================
+         MAIN CONTENT
+    ========================================== -->
+    <div class="main-content">
+
+        <!-- =========================================
+             HERO SECTION
+        ========================================== -->
+        <section class="hero-section">
+
+            <div class="hero-content">
+
+                <p class="hero-tag">
+                    CAMPUS LOST & FOUND
+                </p>
+
+                <h1>
+                    Lost Something on Campus?
+                    <span>Let the Community Help.</span>
+                </h1>
+
+                <p class="hero-text">
+                    Report lost belongings, browse found items,
+                    and reconnect with your things through a
+                    student-friendly campus platform.
+                </p>
+
+                <div class="hero-buttons">
+
+                    <a href="report.html" class="primary-btn">
+                        Report Item
+                    </a>
+
+                    <a href="browse.html" class="secondary-btn">
+                        Browse Items
+                    </a>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- =========================================
+             QUICK ACTION CARDS
+        ========================================== -->
+        <section class="dashboard-grid">
+
+            <div class="card" onclick="location.href='report.html'">
+
+                <div class="card-icon">
+                    ➕
+                </div>
+
+                <h3>
+                    Report Item
+                </h3>
+
+                <p>
+                    Lost or found something? Let everyone know.
+                </p>
+
+            </div>
+
+            <div class="card" onclick="location.href='browse.html'">
+
+                <div class="card-icon">
+                    🔎
+                </div>
+
+                <h3>
+                    Browse Items
+                </h3>
+
+                <p>
+                    Search for your lost belongings here.
+                </p>
+
+            </div>
+
+            <div class="card" onclick="location.href='my-items.html'">
+
+                <div class="card-icon">
+                    📦
+                </div>
+
+                <h3>
+                    My Items
+                </h3>
+
+                <p>
+                    View and manage your previous reports.
+                </p>
+
+            </div>
+
+        </section>
+
+        <!-- =========================================
+             HOW IT WORKS
+        ========================================== -->
+        <section class="steps-section">
+
+            <div class="section-header">
+
+                <p class="section-tag">
+                    SIMPLE PROCESS
+                </p>
+
+                <h2>
+                    How It Works
+                </h2>
+
+                <p>
+                    A quick and student-friendly process to help
+                    lost items find their way back home.
+                </p>
+
+            </div>
+
+            <div class="steps-grid">
+
+                <!-- STEP 1 -->
+                <div class="step-card">
+
+                    <div class="step-icon">
+                        📝
+                    </div>
+
+                    <h3>
+                        Report Item
+                    </h3>
+
+                    <p>
+                        Submit details about the item you lost
+                        or found on campus.
+                    </p>
+
+                </div>
+
+                <!-- STEP 2 -->
+                <div class="step-card">
+
+                    <div class="step-icon">
+                        🔎
+                    </div>
+
+                    <h3>
+                        Browse Listings
+                    </h3>
+
+                    <p>
+                        Students can search through reports
+                        and identify matching belongings.
+                    </p>
+
+                </div>
+
+                <!-- STEP 3 -->
+                <div class="step-card">
+
+                    <div class="step-icon">
+                        🤝
+                    </div>
+
+                    <h3>
+                        Reconnect Safely
+                    </h3>
+
+                    <p>
+                        Coordinate securely and return items
+                        to their rightful owners.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- =========================================
+             RECENT ITEMS
+        ========================================== -->
+        <div id="recentItems"></div>
+
+    </div>
+
+    <!-- =========================================
+         SCRIPTS
+    ========================================== -->
+    <script src="common.js"></script>
+    <script src="index.js"></script>
+
+</body>
+</html>

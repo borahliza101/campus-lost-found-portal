@@ -1,0 +1,183 @@
+/* ==========================================================================
+   RESET & CORE LAYOUT
+   ========================================================================== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, sans-serif;
+  background-color: #f8fafc;
+  overflow: hidden;
+}
+
+.container {
+  display: flex;
+  height: 100vh;
+  width: 100vw;
+}
+
+/* ==========================================================================
+   LEFT SIDE - BRAND HERO PANEL (REFACTORED)
+   ========================================================================== */
+.left {
+  flex: 1.2; /* Slightly wider hero area for better breathing room */
+  position: relative;
+  display: flex;
+  align-items: center;
+  padding: 60px 80px;
+  
+  /* Deep premium gradient overlay for high text contrast over the background graphic */
+  background: 
+    linear-gradient(135deg, rgba(15, 23, 42, 0.95) 30%, rgba(30, 41, 59, 0.6)),
+    url('images/bg.png') no-repeat center;
+  background-size: cover;
+}
+
+/* Container for text content—no solid box, letting the background flow cleanly */
+.overlay {
+  background: none;
+  padding: 0;
+  border-radius: 0;
+  max-width: 580px;
+  animation: fadeIn 0.8s ease-out;
+}
+
+.left h1 {
+  font-size: 48px;
+  font-weight: 800;
+  color: #ffffff;
+  line-height: 1.2;
+  letter-spacing: -0.5px;
+}
+
+/* Accent highlight color matching a modern campus color scheme */
+.left h1 span, 
+.left span {
+  color: #4dabf7;
+  background: linear-gradient(to right, #4dabf7, #339af0);
+  -webkit-background-clip: text;
+  background-clip: text;
+-webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  display: inline-block;
+}
+
+.left p {
+  margin-top: 20px;
+  color: #cbd5e1; /* Smooth slate gray for readability without harsh blinding white */
+  font-size: 18px;
+  line-height: 1.6;
+}
+
+/* ==========================================================================
+   RIGHT SIDE - LOGIN FORM PANEL
+   ========================================================================== */
+.right {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+  padding: 40px;
+  background: 
+    linear-gradient(rgba(248, 250, 252, 0.85), rgba(248, 250, 252, 0.85)),
+    url('images/bg2.png') no-repeat center;
+  background-size: cover;
+}
+
+.login-box {
+  width: 100%;
+  max-width: 420px;
+  padding: 45px 40px;
+  background: rgba(255, 255, 255, 0.75);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border-radius: 24px;
+  box-shadow: 0 20px 40px rgba(15, 23, 42, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.7);
+  transition: transform 0.3s cubic-bezier(0.34, 1.56, 0.64, 1), box-shadow 0.3s ease;
+  display: flex;
+  flex-direction: column;
+}
+
+.login-box:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 30px 60px rgba(15, 23, 42, 0.12);
+}
+
+.login-box h2 {
+  font-size: 26px;
+  color: #0f172a;
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+
+.login-box input {
+  width: 100%;
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  padding: 14px 16px;
+  border-radius: 12px;
+  margin-top: 16px;
+  font-size: 15px;
+  color: #0f172a;
+  transition: all 0.2s ease;
+}
+
+.login-box input:focus {
+  outline: none;
+  border-color: #339af0;
+  box-shadow: 0 0 0 3px rgba(51, 154, 240, 0.15);
+}
+
+.login-box button {
+  width: 100%;
+  margin-top: 24px;
+  padding: 14px;
+  border: none;
+  border-radius: 12px;
+  font-size: 16px;
+  font-weight: 600;
+  color: #ffffff;
+  cursor: pointer;
+  background: linear-gradient(135deg, #4dabf7, #339af0);
+  box-shadow: 0 4px 12px rgba(51, 154, 240, 0.3);
+  transition: all 0.2s ease;
+}
+
+.login-box button:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 6px 20px rgba(51, 154, 240, 0.4);
+}
+
+.login-box button:active {
+  transform: translateY(1px);
+}
+
+#error {
+  color: #ef4444;
+  font-size: 14px;
+  margin-top: 12px;
+  font-weight: 500;
+  text-align: center;
+}
+
+/* ==========================================================================
+   ANIMATIONS & RESPONSIVENESS
+   ========================================================================== */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@media (max-width: 900px) {
+  .left {
+    display: none; /* Hide hero section on mobile screens */
+  }
+  .right {
+    flex: 1;
+  }
+}

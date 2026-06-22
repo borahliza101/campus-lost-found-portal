@@ -1,0 +1,397 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, sans-serif;
+    background: #f8fafc;
+    min-height: 100vh;
+    color: #1e293b;
+    overflow-x: hidden;
+}
+
+/* =========================================
+   NAVBAR (Preserved original logo identity)
+========================================= */
+.navbar {
+    background: white;
+    padding: 15px 80px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+    position: relative;
+    z-index: 10;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+    color: #111;
+}
+
+.logo span {
+    color: green; /* Left exactly as requested */
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #555;
+    margin-left: 20px;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+    color: #2563eb;
+}
+
+.logout-btn {
+    background: #ff4d4d;
+    color: white;
+    border: none;
+    padding: 7px 15px;
+    border-radius: 6px;
+    cursor: pointer;
+    margin-left: 15px;
+    transition: 0.3s;
+}
+
+.logout-btn:hover {
+    background: #ff3333;
+}
+
+/* =========================================
+   SPLIT LAYOUT CONTAINER
+========================================= */
+.app-layout {
+    display: flex;
+    min-height: calc(100vh - 68px);
+    max-width: 1440px;
+    margin: 0 auto;
+}
+
+/* LEFT SIDEBAR PANEL (Deep Dark Blue Gradient) */
+.sidebar-panel {
+    flex: 0 0 40%;
+    background: linear-gradient(135deg, #0b1329 0%, #172242 100%);
+    color: white;
+    padding: 60px 50px;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    border-bottom-left-radius: 0px;
+}
+
+.sidebar-sticky-content {
+    position: sticky;
+    top: 100px;
+}
+
+.hero-badge {
+    display: inline-block;
+    padding: 6px 14px;
+    border-radius: 100px;
+    background: rgba(255,255,255,0.08);
+    border: 1px solid rgba(255,255,255,0.12);
+    font-size: 11px;
+    letter-spacing: 1.5px;
+    margin-bottom: 24px;
+    font-weight: 700;
+    color: #94a3b8;
+}
+
+.sidebar-panel h1 {
+    font-size: 42px;
+    letter-spacing: -1px;
+    margin-bottom: 18px;
+    font-weight: 800;
+    line-height: 1.2;
+}
+
+.sidebar-panel h1 span {
+    color: #60a5fa;
+}
+
+.sidebar-panel p {
+    color: #94a3b8;
+    font-size: 16px;
+    line-height: 1.6;
+    margin-bottom: 40px;
+}
+
+/* Floating feature tip box */
+.info-card {
+    background: rgba(255, 255, 255, 0.04);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    border-radius: 16px;
+    padding: 20px;
+    display: flex;
+    gap: 16px;
+}
+
+.info-card h4 {
+    color: white;
+    font-size: 15px;
+    margin-bottom: 4px;
+}
+
+.info-card p {
+    font-size: 13.5px;
+    margin-bottom: 0;
+    color: #94a3b8;
+    line-height: 1.5;
+}
+
+.info-card-icon {
+    font-size: 20px;
+    margin-top: 2px;
+}
+
+/* RIGHT SIDE FORM PANEL */
+.form-panel {
+    flex: 1;
+    padding: 60px 80px;
+    background: #f8fafc;
+    display: flex;
+    align-items: flex-start;
+    justify-content: center;
+}
+
+.form-box {
+    background: white;
+    width: 100%;
+    max-width: 680px;
+    padding: 40px;
+    border-radius: 20px;
+    border: 1px solid #e2e8f0;
+    box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.02), 0 8px 10px -6px rgba(0, 0, 0, 0.02);
+}
+
+.form-section {
+    margin-bottom: 32px;
+    padding-bottom: 24px;
+    border-bottom: 1px solid #f1f5f9;
+}
+
+.form-section:last-of-type {
+    border-bottom: none;
+    margin-bottom: 20px;
+}
+
+.form-section h3 {
+    font-size: 18px;
+    color: #0f172a;
+    margin-bottom: 20px;
+    font-weight: 700;
+}
+
+/* GRID SETUP FOR LAYOUT ALIGNMENT */
+.form-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+.input-group {
+    display: flex;
+    flex-direction: column;
+}
+
+.full-width {
+    grid-column: span 2;
+}
+
+/* =========================================
+   INPUT STYLES
+========================================= */
+.input-group label {
+    font-size: 14px;
+    font-weight: 600;
+    color: #475569;
+    margin-bottom: 8px;
+}
+
+input[type="text"],
+input[type="tel"],
+select,
+textarea {
+    width: 100%;
+    padding: 12px 16px;
+    border: 1px solid #cbd5e1;
+    border-radius: 10px;
+    font-family: inherit;
+    font-size: 15px;
+    color: #0f172a;
+    background: #ffffff;
+    transition: all 0.2s;
+    outline: none;
+}
+
+select {
+    appearance: none;
+    background-image: url("data:image/svg+xml;charset=UTF-8,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%2364748b' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3e%3capolyline points='6 9 12 15 18 9'%3e%3c/polyline%3e%3c/svg%3e");
+    background-repeat: no-repeat;
+    background-position: right 16px center;
+    background-size: 16px;
+    padding-right: 40px;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+    border-color: #2563eb;
+    box-shadow: 0 0 0 4px rgba(37, 99, 235, 0.1);
+}
+
+textarea {
+    resize: vertical;
+}
+
+/* PHONE INPUT */
+.phone-group {
+    display: flex;
+}
+
+.country-code {
+    width: 75px;
+    text-align: center;
+    background: #f1f5f9 !important;
+    border-right: none !important;
+    border-radius: 10px 0 0 10px !important;
+    color: #64748b;
+    font-weight: 600;
+}
+
+.phone-group input[type="tel"] {
+    border-radius: 0 10px 10px 0;
+}
+
+/* FILE DRAG ZONE */
+.file-dropzone {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 30px 20px;
+    background: #f8fafc;
+    border: 2px dashed #cbd5e1;
+    border-radius: 12px;
+    cursor: pointer;
+    transition: all 0.2s;
+    text-align: center;
+}
+
+.file-dropzone:hover {
+    background: #f1f5f9;
+    border-color: #2563eb;
+}
+
+.upload-icon {
+    color: #64748b;
+    margin-bottom: 8px;
+}
+
+.file-dropzone:hover .upload-icon {
+    color: #2563eb;
+}
+
+.dropzone-text {
+    font-size: 14px;
+    font-weight: 600;
+    color: #334155;
+}
+
+.dropzone-subtext {
+    font-size: 12px;
+    color: #64748b;
+    margin-top: 2px;
+}
+
+input[type="file"] {
+    display: none;
+}
+
+/* BUTTONS */
+.button-group {
+    display: flex;
+    gap: 14px;
+    margin-top: 10px;
+}
+
+.submit-btn {
+    flex: 2;
+    height: 48px;
+    border: none;
+    border-radius: 10px;
+    background: #2563eb;
+    color: white;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+.submit-btn:hover {
+    background: #1d4ed8;
+}
+
+.back-btn {
+    flex: 1;
+    height: 48px;
+    background: transparent;
+    border: 1px solid #cbd5e1;
+    border-radius: 10px;
+    color: #64748b;
+    cursor: pointer;
+    font-size: 15px;
+    font-weight: 600;
+    transition: all 0.2s;
+}
+
+.back-btn:hover {
+    background: #f1f5f9;
+    color: #334155;
+}
+
+/* =========================================
+   RESPONSIVE DESIGN
+========================================= */
+@media (max-width: 1024px) {
+    .app-layout {
+        flex-direction: column;
+    }
+    .sidebar-panel {
+        flex: none;
+        padding: 45px 30px;
+    }
+    .form-panel {
+        padding: 40px 20px;
+    }
+}
+
+@media (max-width: 768px) {
+    .navbar {
+        padding: 15px 25px;
+    }
+    .form-box {
+        padding: 24px;
+    }
+    .form-grid {
+        grid-template-columns: 1fr;
+    }
+    .full-width {
+        grid-column: span 1;
+    }
+    .button-group {
+        flex-direction: column;
+    }
+}

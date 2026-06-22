@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+
+    <title>My Reports - Lost & Found</title>
+
+    <link rel="stylesheet" href="my-items.css">
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+
+    <nav class="navbar">
+
+        <div class="logo">
+            Lost<span>&Found</span>
+        </div>
+
+        <div class="nav-links">
+
+            <a href="index.html">
+                Home
+            </a>
+
+            <a href="browse.html">
+                Browse
+            </a>
+
+            <a href="report.html">
+                Report
+            </a>
+
+            <a href="my-items.html" class="active">
+                My Items
+            </a>
+
+            <button onclick="logout()" class="logout-btn">
+                Logout
+            </button>
+
+        </div>
+
+    </nav>
+
+    <!-- PAGE HEADER -->
+
+    <section class="my-items-hero">
+
+        <div class="hero-content">
+
+            <span class="hero-badge">
+                MANAGE REPORTS
+            </span>
+
+            <h1>
+                My Reported Items
+            </h1>
+
+            <p>
+                Track, manage, and update your lost or found item reports.
+            </p>
+
+        </div>
+
+    </section>
+
+    <!-- MAIN CONTENT -->
+
+    <div class="my-items-container">
+
+        <!-- PROFILE HEADER -->
+
+        <div class="profile-header">
+
+            <div>
+
+                <h2>
+                    Student Dashboard
+                </h2>
+
+                <p>
+                    Managing reports for Student ID:
+                    <span id="displayReg"></span>
+                </p>
+
+            </div>
+
+            <div class="stats-box">
+
+                <div class="stat-card">
+
+                    <h3 id="totalReports">
+                        0
+                    </h3>
+
+                    <span>
+                        Reports
+                    </span>
+
+                </div>
+
+                <div class="stat-card">
+
+                    <h3 id="activeReports">
+                        0
+                    </h3>
+
+                    <span>
+                        Active
+                    </span>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- ITEMS LIST -->
+
+        <div
+            class="items-list-container"
+            id="myItemsList"
+        >
+
+            <!-- ITEMS WILL LOAD HERE -->
+
+        </div>
+
+    </div>
+
+    <!-- SCRIPTS -->
+
+    <script src="common.js"></script>
+
+    <script src="my-items.js"></script>
+
+</body>
+
+</html>

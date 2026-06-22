@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Report Item - Lost & Found</title>
+    <link rel="stylesheet" href="report.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="logo">
+            Lost<span>&Found</span>
+        </div>
+        <div class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="browse.html">Browse</a>
+            <a href="report.html" class="active">Report</a>
+            <a href="my-items.html">My Items</a>
+            <button onclick="logout()" class="logout-btn">Logout</button>
+        </div>
+    </nav>
+
+    <div class="app-layout">
+        
+        <div class="sidebar-panel">
+            <div class="sidebar-sticky-content">
+                <span class="hero-badge">CAMPUS SERVICES</span>
+                <h1>Report Lost or <br><span>Found Items</span></h1>
+                <p>Submit precise details to help fellow campus students reconnect with their missing belongings quickly and safely.</p>
+                
+                <div class="info-card">
+                    <div class="info-card-icon">💡</div>
+                    <div>
+                        <h4>Quick Tip</h4>
+                        <p>Adding a clear description and location increases recovery rates by over 80%.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="form-panel">
+            <div class="form-box">
+                <form id="reportForm">
+
+                    <div class="form-section">
+                        <h3>Item Details</h3>
+                        <div class="form-grid">
+                            <div class="input-group">
+                                <label for="type">Type</label>
+                                <select id="type">
+                                    <option value="Lost">Lost an Item</option>
+                                    <option value="Found">Found an Item</option>
+                                </select>
+                            </div>
+
+                            <div class="input-group">
+                                <label for="itemName">Item Name</label>
+                                <input type="text" id="itemName" placeholder="e.g. Black Dell Laptop" required>
+                            </div>
+
+                            <div class="input-group full-width">
+                                <label for="category">Category</label>
+                                <select id="category" required>
+                                    <option value="" disabled selected>Select Category</option>
+                                    <option value="Electronics">Electronics</option>
+                                    <option value="ID Cards & Keys">ID Cards & Keys</option>
+                                    <option value="Books & Stationery">Books & Stationery</option>
+                                    <option value="Accessories">Accessories</option>
+                                    <option value="Bags">Bags</option>
+                                    <option value="Clothing">Clothing</option>
+                                    <option value="Others">Others</option>
+                                </select>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="form-section">
+                        <h3>Location & Description</h3>
+                        <div class="form-grid">
+                            <div class="input-group full-width">
+                                <label for="location">Where was it last seen?</label>
+                                <input type="text" id="location" placeholder="e.g. Library Study Hall" required>
+                            </div>
+
+                            <div class="input-group full-width">
+                                <label for="desc">Item Description</label>
+                                <textarea id="desc" placeholder="Provide clear identifying details (color, brand, scratches, stickers)..." rows="4"></textarea>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="form-section">
+                        <h3>Upload Image</h3>
+                        <div class="input-group full-width">
+                            <label class="file-dropzone" for="image">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="upload-icon"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="17 8 12 3 7 8"></polyline><line x1="12" y1="3" x2="12" y2="15"></line></svg>
+                                <span class="dropzone-text">Click to upload or drag image here</span>
+                                <span class="dropzone-subtext">Supports JPG, PNG up to 5MB</span>
+                                <input type="file" id="image" accept="image/*">
+                            </label>
+                        </div>
+                    </div>
+
+                    <div class="form-section">
+                        <h3>Contact Details</h3>
+                        <div class="input-group">
+                            <label for="contactNo">Contact Number</label>
+                            <div class="phone-group">
+                                <input type="text" value="+91" class="country-code" readonly tabindex="-1">
+                                <input type="tel" id="contactNo" placeholder="Enter 10 digit number" pattern="[0-9]{10}" required>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="button-group">
+                        <button type="submit" class="submit-btn">Post Report</button>
+                        <button type="button" class="back-btn" onclick="location.href='index.html'">Cancel</button>
+                    </div>
+
+                </form>
+            </div>
+        </div>
+
+    </div>
+
+    <script src="common.js"></script>
+    <script src="report.js"></script>
+</body>
+</html>

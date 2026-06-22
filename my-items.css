@@ -1,0 +1,556 @@
+/* =========================================
+   RESET & GLOBAL
+========================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background: #f1f5f9;
+    min-height: 100vh;
+    color: #0f172a;
+}
+
+/* =========================================
+   NAVBAR
+========================================= */
+
+.navbar {
+    background: white;
+    padding: 15px 80px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+    color: #111;
+}
+
+.logo span {
+    color: green;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #555;
+    margin-left: 20px;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+.nav-links a:hover {
+    color: #4dabf7;
+}
+
+.nav-links a.active {
+    color: #4dabf7;
+}
+
+.logout-btn {
+    background: #ff4d4d;
+    color: white;
+    border: none;
+    padding: 7px 15px;
+    border-radius: 6px;
+    cursor: pointer;
+    margin-left: 15px;
+    transition: 0.3s;
+}
+
+.logout-btn:hover {
+    background: #ff3333;
+}
+
+/* =========================================
+   HERO SECTION
+========================================= */
+
+.my-items-hero {
+
+    max-width: 1200px;
+
+    margin: 40px auto 0;
+
+    background:
+        linear-gradient(
+            to right,
+            #172033,
+            #31456b
+        );
+
+    border-radius: 30px;
+
+    padding: 65px 50px;
+
+    text-align: center;
+
+    color: white;
+}
+
+.hero-badge {
+
+    display: inline-block;
+
+    padding: 8px 18px;
+
+    border-radius: 30px;
+
+    background: rgba(255,255,255,0.1);
+
+    border: 1px solid rgba(255,255,255,0.15);
+
+    font-size: 12px;
+
+    letter-spacing: 1px;
+
+    margin-bottom: 20px;
+
+    font-weight: 700;
+}
+
+.my-items-hero h1 {
+
+    font-size: 52px;
+
+    line-height: 1.1;
+
+    margin-bottom: 18px;
+
+    font-weight: 800;
+}
+
+.my-items-hero p {
+
+    max-width: 700px;
+
+    margin: auto;
+
+    color: rgba(255,255,255,0.82);
+
+    font-size: 17px;
+
+    line-height: 1.7;
+}
+
+/* =========================================
+   MAIN CONTAINER
+========================================= */
+
+.my-items-container {
+
+    max-width: 1100px;
+
+    margin: 50px auto;
+
+    padding: 0 20px;
+}
+
+/* =========================================
+   PROFILE HEADER
+========================================= */
+
+.profile-header {
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+    margin-bottom: 35px;
+
+    gap: 20px;
+
+    flex-wrap: wrap;
+}
+
+.profile-header h2 {
+
+    font-size: 30px;
+
+    color: #0f172a;
+
+    margin-bottom: 8px;
+
+    font-weight: 700;
+}
+
+.profile-header p {
+
+    color: #64748b;
+
+    font-size: 15px;
+}
+
+#displayReg {
+
+    color: #3b82f6;
+
+    font-weight: 700;
+}
+
+/* =========================================
+   STATS
+========================================= */
+
+.stats-box {
+
+    display: flex;
+
+    gap: 18px;
+}
+
+.stat-card {
+
+    background: white;
+
+    min-width: 120px;
+
+    padding: 20px;
+
+    border-radius: 18px;
+
+    text-align: center;
+
+    border: 1px solid #e2e8f0;
+
+    box-shadow:
+        0 4px 18px rgba(15,23,42,0.04);
+}
+
+.stat-card h3 {
+
+    font-size: 30px;
+
+    color: #2563eb;
+
+    margin-bottom: 6px;
+
+    font-weight: 800;
+}
+
+.stat-card span {
+
+    font-size: 13px;
+
+    color: #64748b;
+
+    font-weight: 600;
+}
+
+/* =========================================
+   ITEMS LIST
+========================================= */
+
+.items-list-container {
+
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 22px;
+}
+
+/* =========================================
+   ITEM CARD
+========================================= */
+
+.item-row {
+
+    background: white;
+
+    border-radius: 22px;
+
+    padding: 26px;
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+    gap: 25px;
+
+    transition: 0.3s;
+
+    border: 1px solid #e2e8f0;
+
+    box-shadow:
+        0 8px 25px rgba(15,23,42,0.04);
+
+    position: relative;
+
+    overflow: hidden;
+}
+
+.item-row:hover {
+
+    transform: translateY(-4px);
+
+    box-shadow:
+        0 18px 35px rgba(15,23,42,0.08);
+}
+
+/* LEFT BORDER */
+
+.item-row::before {
+
+    content: "";
+
+    position: absolute;
+
+    left: 0;
+
+    top: 0;
+
+    width: 5px;
+
+    height: 100%;
+
+    background: #3b82f6;
+}
+
+.item-row.found-type::before {
+
+    background: #22c55e;
+}
+
+/* =========================================
+   ITEM INFO
+========================================= */
+
+/* =========================================
+   ITEM INFO
+========================================= */
+
+.item-info {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 22px;
+
+    flex: 1;
+}
+
+/* ITEM IMAGE */
+
+.item-image {
+
+    width: 110px;
+
+    height: 110px;
+
+    object-fit: cover;
+
+    border-radius: 18px;
+
+    border: 1px solid #e2e8f0;
+
+    background: #f8fafc;
+
+    flex-shrink: 0;
+}
+
+.item-info h3 {
+
+    font-size: 28px;
+
+    color: #0f172a;
+
+    margin-bottom: 10px;
+
+    font-weight: 700;
+}
+
+.item-info p {
+
+    color: #64748b;
+
+    font-size: 14px;
+
+    margin-bottom: 8px;
+
+    line-height: 1.6;
+}
+
+/* =========================================
+   ACTION BUTTONS
+========================================= */
+
+.item-actions {
+
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 12px;
+}
+
+/* RESOLVE BUTTON */
+
+.resolve-btn {
+
+    background: #eef2ff;
+
+    color: #4f46e5;
+
+    border: 1px solid #c7d2fe;
+
+    padding: 12px 18px;
+
+    border-radius: 12px;
+
+    cursor: pointer;
+
+    font-weight: 600;
+
+    transition: 0.3s;
+}
+
+.resolve-btn:hover {
+
+    background: #e0e7ff;
+}
+
+
+/* DELETE BUTTON */
+
+.delete-btn {
+
+    background: #fff1f2;
+
+    color: #ef4444;
+
+    border: 1px solid #fecdd3;
+
+    padding: 12px 18px;
+
+    border-radius: 12px;
+
+    cursor: pointer;
+
+    font-weight: 600;
+
+    transition: 0.3s;
+}
+
+.delete-btn:hover {
+
+    background: #ffe4e6;
+}
+
+/* =========================================
+   EMPTY STATE
+========================================= */
+
+.empty-state {
+
+    background: white;
+
+    padding: 60px 30px;
+
+    border-radius: 24px;
+
+    text-align: center;
+
+    border: 1px solid #e2e8f0;
+
+    color: #64748b;
+
+    box-shadow:
+        0 8px 25px rgba(15,23,42,0.04);
+}
+
+.empty-state h2 {
+
+    font-size: 28px;
+
+    margin-bottom: 10px;
+
+    color: #0f172a;
+}
+
+.empty-state p {
+
+    font-size: 15px;
+}
+
+/* =========================================
+   RESPONSIVE
+========================================= */
+
+@media (max-width: 768px) {
+
+    .navbar {
+
+        padding: 15px 25px;
+
+        flex-direction: column;
+
+        gap: 15px;
+    }
+
+    .my-items-hero {
+
+        margin: 25px 15px 0;
+
+        padding: 45px 25px;
+    }
+
+    .my-items-hero h1 {
+
+        font-size: 38px;
+    }
+
+    .my-items-hero p {
+
+        font-size: 15px;
+    }
+
+    .profile-header {
+
+        flex-direction: column;
+
+        align-items: flex-start;
+    }
+
+    .stats-box {
+
+        width: 100%;
+    }
+
+    .stat-card {
+
+        flex: 1;
+    }
+
+    .item-row {
+
+        flex-direction: column;
+
+        align-items: flex-start;
+    }
+
+    .item-actions {
+
+        width: 100%;
+
+        flex-direction: row;
+    }
+
+    .resolve-btn,
+    .delete-btn {
+
+        flex: 1;
+    }
+}
